@@ -7,13 +7,12 @@ MyProfile is a personal portfolio website developed to showcase user profile, sk
 
 ## Technologies Used
 
-- Frontend: Angular, TypeScript, HTML, CSS, Tailwind CSS
+- Frontend: Angular, Tailwind CSS, TypeScript, HTML, CSS, 
 - Backend: ASP.NET Core Web API, C#
-- Database: Microsoft SQL Server (MSSQL)
+- Database: Microsoft SQL Server (MSSQL), SQL
 - Authentication: JWT
 - AI Integration: Google Gemini AI
 - Restful API: HTTP Client
-
 
 ## Main Features
 
