@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GeminiFileSearchSetup")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8539ee1c109379ebb41cb9d6a0680ea073b121d8")]
 [assembly: System.Reflection.AssemblyProductAttribute("GeminiFileSearchSetup")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GeminiFileSearchSetup")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
